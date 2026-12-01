@@ -11,6 +11,14 @@ On the Nexus mod page here: https://www.nexusmods.com/ironlung/mods/10
 2. Extract the contents of the zip into the same folder as the game's exe (I have pre-packaged BepinEx for you in the zip.)
 3. Play!
 
+## Controls
+- Movement: Left Thumbstick
+- Virtual Turning: Right Thumbstick
+- Crouch: Right Thumbstick Click
+- Grabbing: Grip
+- Interact: Trigger
+- Menu: X
+
 ## Main Features
 - 6-DOF Motion Controller support.
 - Overhauled props to allow proper interaction in VR.
