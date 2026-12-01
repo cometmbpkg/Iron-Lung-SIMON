@@ -1,4 +1,4 @@
-![alt text](Cover.png)
+![alt text](media/Cover.png)
 
 # Iron Lung: SIMON
 This mod transforms Iron Lung into a full-fledged VR game, adds a full player model of Simon, and allows you to play the game from start to finish entirely in your VR headset. I made this mod to celebrate the physical release of the movie. Congratulations to Mark, David, and the rest of the team behind that beautiful film.
