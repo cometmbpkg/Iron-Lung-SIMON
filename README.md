@@ -33,6 +33,6 @@ You NEED a VR headset and a PC to run this mod. Ideally through SteamVR, as I've
 
 ## Credits
 - David Szymanski, for creating the game.
-- Mark Fischbach/Markiplier, for the movie adaptation and Simon.
+- Mark Fischbach/Markiplier, for the movie adaptation.
 - OhTheGuiltRW on Twitter, for the Simon model.
 - AriTechDelusion, Jet_dino, and PeachyVA, for testing the mod.
